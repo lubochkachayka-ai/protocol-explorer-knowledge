@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="39 уроков Protocol Explorer: сетевые протоколы, их связи и сценарии обмена.">
+<title>Атлас сетевых протоколов</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="mark" aria-hidden="true">◎</span> Атлас протоколов</a>
+    <nav aria-label="Разделы сайта"><a href="#catalog">Каталог</a><a href="#scenarios">Сценарии</a></nav>
+    <a class="source" href="https://protocol-explorer-alpha.vercel.app/">Protocol Explorer</a>
+  </div>
+</header>
+<main>
+  <section class="wrap hero">
+    <div class="intro">
+      <p class="eyebrow">БАЗА ЗНАНИЙ О СЕТЯХ</p>
+      <h1>Атлас сетевых<br>протоколов<span>.</span></h1>
+      <p class="lead">Как данные находят адресата, устанавливают защищённое соединение и превращаются в страницу, письмо или видеозвонок.</p>
+      <div class="actions"><a class="primary" href="#catalog">Открыть каталог</a><a class="secondary" href="#scenarios">Смотреть сценарии</a></div>
+    </div>
+    <figure class="network" aria-label="Стек веб-соединения: HTTPS через TLS, TCP и IP">
+      <figcaption><span>СТЕК СОЕДИНЕНИЯ</span><span>HTTPS</span></figcaption>
+      <div class="stack">
+        <div><span>Приложение</span><strong>HTTP</strong></div>
+        <div><span>Защита</span><strong>TLS</strong></div>
+        <div><span>Транспорт</span><strong>TCP</strong></div>
+        <div><span>Маршрутизация</span><strong>IP</strong></div>
+      </div>
+      <p class="network-note">Запрос приложения проходит через несколько уровней сети</p>
+    </figure>
+  </section>
+  <div class="wrap metrics"><span><strong>39</strong> уроков</span><span><strong>6</strong> разделов</span><span><strong>2</strong> сквозных сценария</span></div>
+  <section class="wrap catalog" id="catalog">
+    <div class="section-head"><div><p class="eyebrow">СПРАВОЧНИК</p><h2>Каталог протоколов</h2></div>
+    <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по каталогу" aria-label="Поиск по каталогу"></label></div>
+    <div class="layout">
+      <div class="filters" id="filters" aria-label="Фильтр по разделам"></div>
+      <div><p id="count" class="count" role="status"></p><div id="lessons" class="cards"></div></div>
+    </div>
+  </section>
+  <section class="wrap scenarios" id="scenarios"><p class="eyebrow">ПРОТОКОЛЫ ВМЕСТЕ</p><h2>Сквозные сценарии</h2><div id="routes"></div></section>
+</main>
+<footer class="wrap footer"><span>Атлас сетевых протоколов</span><a href="https://protocol-explorer-alpha.vercel.app/">Источник · Protocol Explorer, Dilum Sanjaya</a></footer>
+<dialog id="lesson" aria-labelledby="lesson-title"><div class="dialog-inner"><button id="close" type="button" aria-label="Закрыть">×</button><p class="eyebrow" id="lesson-group"></p><h2 id="lesson-title"></h2><p id="lesson-summary"></p><h3>В демонстрации</h3><p id="lesson-trace"></p><h3>Связанные уроки</h3><div id="related"></div></div></dialog>
+</body>
+</html>
